@@ -20,10 +20,6 @@ A web development project focused on building a structured and user-friendly web
 
 Technologies: HTML5 • CSS3 • JavaScript
 
-🔹 SEPM Project
-
-A software engineering project developed as part of my academic learning, focusing on software development concepts and practical implementation.
-
 Technologies: Java • MySQL
 
 More projects will be added as I continue building and exploring new technologies.
